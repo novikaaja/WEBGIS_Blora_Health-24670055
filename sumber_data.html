@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <title>Sumber Data | WebGIS Blora Health</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="WebGIS, Blora, fasilitas kesehatan, puskesmas, rumah sakit, peta sebaran" name="keywords">
+    <meta content="Data, batas wilayah, dan referensi yang digunakan dalam penelitian dan peta." name="description">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    
+    
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/modern.css" rel="stylesheet">
+    <link href="css/halaman.css" rel="stylesheet">
+</head>
+<body class="inner">
+<nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
+            <a href="index.html" class="navbar-brand p-0">
+                <span class="h3 text-primary m-0">
+                    <i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+                    aria-controls="navbarCollapse" aria-expanded="false"
+                    aria-label="Buka menu navigasi">
+                <span class="fa fa-bars"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto py-0">
+                    <a href="index.html" class="nav-item nav-link">Beranda</a>
+                    <a href="peta_persebaran.html" class="nav-item nav-link">Peta Sebaran</a>
+
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Data</a>
+                        <div class="dropdown-menu m-0">
+                            <a href="data_kecamatan.html" class="dropdown-item">Data Kecamatan</a>
+                            <a href="statistik.html" class="dropdown-item">Statistik</a>
+                        </div>
+                    </div>
+
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Informasi</a>
+                        <div class="dropdown-menu m-0">
+                            <a href="sumber_data.html" class="dropdown-item active" aria-current="page">Sumber Data</a>
+                            <a href="metodologi.html" class="dropdown-item">Metodologi</a>
+                        </div>
+                    </div>
+
+                    <a href="kontak.html" class="nav-item nav-link">Kontak</a>
+                </div>
+
+                <a href="data/peta_blora_health.zip" download
+                   class="btn btn-primary rounded-pill text-white py-2 px-4 ms-lg-3 mt-3 mt-lg-0">
+                    <i class="fas fa-download me-2"></i>Unduh Data</a>
+            </div>
+        </nav>
+<header class="page-banner"><div class="container">
+<ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Beranda</a></li><li class="breadcrumb-item active">Sumber Data</li></ol>
+<h1>Sumber data dan referensi</h1><p>Data, batas wilayah, dan referensi yang digunakan dalam penelitian dan peta.</p></div></header>
+<main class="page-body"><div class="container">
+<section class="blok"><h2>Data</h2><p>Data atribut per kecamatan diambil dari tabel BPS Kabupaten Blora berikut, lalu dimasukkan ke QGIS.</p><div class="tabel-wrap"><table class="tabel"><thead><tr><th>No</th><th>Data</th><th>Sumber</th><th>Tahun</th><th>Dipakai pada</th><th>Tautan</th></tr></thead><tbody><tr><td>1</td><td>Jumlah rumah sakit umum, rumah sakit khusus, puskesmas, klinik pratama, dan posyandu menurut kecamatan</td><td>BPS Kabupaten Blora</td><td>2025</td><td>Data Kecamatan: Fasilitas Kesehatan</td><td><a href="https://blorakab.bps.go.id/id/statistics-table/3/YmlzemNGUkNVblZLVVhOblREWnZXbkEzWld0eVVUMDkjMw%3D%3D/number-of-general-hospital--specialized-hospital--public-health-center--primary-clinic--and-integrated-health-post-by-subdistrict-in-blora-regency--2016.html?year=2025" target="_blank" rel="noopener">Buka tabel</a></td></tr><tr><td>2</td><td>Jumlah desa/kelurahan yang memiliki sarana kesehatan menurut kecamatan</td><td>BPS Kabupaten Blora</td><td>2025</td><td>Data Kecamatan: Sarana Kesehatan</td><td><a href="https://blorakab.bps.go.id/id/statistics-table/3/TXpoNlpEWjNWWGczYnpSdFVVVnRSa1pPWlVwWmR6MDkjMyMzMzE2/jumlah-desa-sup-1-sup-kelurahan-yang-memiliki-sarana-kesehatan-menurut-kecamatan-di-kabupaten-blora.html?year=2025" target="_blank" rel="noopener">Buka tabel</a></td></tr><tr><td>3</td><td>Jumlah penduduk, laju pertumbuhan penduduk, distribusi persentase penduduk, kepadatan penduduk, dan rasio jenis kelamin menurut kecamatan</td><td>BPS Kabupaten Blora</td><td>2025</td><td>Data Kecamatan: Jumlah Penduduk</td><td><a href="https://blorakab.bps.go.id/" target="_blank" rel="noopener">Buka situs BPS</a></td></tr></tbody></table></div></section><section class="blok"><h2>Batas administrasi</h2><div class="tabel-wrap"><table class="tabel"><thead><tr><th>Data</th><th>Sumber</th><th>Keterangan</th><th>Tautan</th></tr></thead><tbody><tr><td>Batas administrasi wilayah (kecamatan) Kabupaten Blora</td><td>GeoIT (batas-admin.geoit.dev)</td><td>Dipakai sebagai poligon kecamatan pada peta.</td><td><a href="https://batas-admin.geoit.dev/" target="_blank" rel="noopener">Buka situs</a></td></tr></tbody></table></div></section><section class="blok"><h2>Referensi</h2><ol class="daftar-ref"><li value="1">Badan Pusat Statistik Kabupaten Blora, “Jumlah Rumah Sakit Umum, Rumah Sakit Khusus, Puskesmas, Klinik Pratama, dan Posyandu Menurut Kecamatan di Kabupaten Blora, 2025.” Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://blorakab.bps.go.id/id/statistics-table/3/YmlzemNGUkNVblZLVVhOblREWnZXbkEzWld0eVVUMDkjMw%3D%3D/number-of-general-hospital--specialized-hospital--public-health-center--primary-clinic--and-integrated-health-post-by-subdistrict-in-blora-regency--2016.html?year=2025" target="_blank" rel="noopener">Lihat sumber ↗</a></li><li value="2">Badan Pusat Statistik Kabupaten Blora, “Indikator Kabupaten Blora Kabupaten Blora,” 2025.</li><li value="3">R. Gita Cahyani Sese, P. Kebijakan dan Manajemen Kesehatan, F. Kedokteran, K. Masyarakat dan Keperawatan, and U. Gadjah Mada, “Analisis Pemetaan Radius Jangkauan Fasilitas Kesehatan di Kota Palu Provinsi Sulawesi Tengah,” Apr. 2025. [Online].</li><li value="4">J. C. E. Talakua and V. V. Tuerah, “Analisis Spasial Ketersediaan dan Keterjangkauan Fasilitas Kesehatan untuk Mendukung Kesehatan Wisata di Kecamatan Kuta,” *Majalah Geografi Indonesia*, vol. 36, no. 2, p. 95, Jun. 2022, doi: 10.22146/mgi.70636.</li><li value="5">Amos Sumajouw, Judy Waani, and Ingerid Moniaga, “Analisis Ketersediaan Dan Kebutuhan Fasilitas Kesehatan Di Kabupaten Minahasa Studi Kasus Di Kecamatan Remboken Dan Kecamatan Kakas Barat Dengan Menggunakan Metode Network Analisis,” *Jurnal SPASIAL*, 2025, Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://ejournal.unsrat.ac.id/v3/index.php/spasial/article/download/62584/49742/158055" target="_blank" rel="noopener">Lihat sumber ↗</a></li><li value="6">R. Astuti, M. Rahmaniati, and P. Yuniar, “Pola Persebaran Rumah Sakit dan Jangkauan Layanan Rumah Sakit di Provinsi DKI Jakarta: Pendekatan Sistem Informasi Geografis,” *Jurnal Ilmu Kesehatan Masyarakat*, vol. 15, no. 05, pp. 571–580, Sep. 2026, doi: 10.33221/jikm.v15i05.4785.</li><li value="7">Badan Pusat Statistik Kabupaten Blora, “Profil Kesehatan Kabupaten Blora 2025,” vol. 5, pp. xxvi–94, 2025, Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://blorakab.bps.go.id/id/publication/2025/12/31/1ecb436815b8b3e70d7ec92e/profil-kesehatan-kabupaten-blora-2025.html" target="_blank" rel="noopener">Lihat sumber ↗</a></li><li value="8">Badan Pusat Statistik Kabupaten Blora, “Jumlah Desa1/Kelurahan Yang Memiliki Sarana Kesehatan Menurut Kecamatan di Kabupaten Blora, 2025.” Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://blorakab.bps.go.id/id/statistics-table/3/TXpoNlpEWjNWWGczYnpSdFVVVnRSa1pPWlVwWmR6MDkjMyMzMzE2/jumlah-desa-sup-1-sup-kelurahan-yang-memiliki-sarana-kesehatan-menurut-kecamatan-di-kabupaten-blora.html?year=2025" target="_blank" rel="noopener">Lihat sumber ↗</a></li><li value="9">QGIS Development Team, “QGIS Geographic Information System.” Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://qgis.org/" target="_blank" rel="noopener">Lihat sumber ↗</a></li><li value="10">Amanda Maukar, Sonny Tilaar, and Steven Lintong, “Pola Persebaran Dan Keterjangkauan Fasilitas Kesehatan Di Kota Bitung Menggunakan Konsep Neighborhood Unit,” vol. 22, Nov. 2025, Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://ejournal.unsrat.ac.id/v3/index.php/jmm/article/download/62837/51535/168849" target="_blank" rel="noopener">Lihat sumber ↗</a></li><li value="11">Wahyu Purnama Sari, Azka Fauzan Firdaus, Daffa Fauzan Dzaki, Nurul Fallah Kurniawan, and Remi Maulani Hidayat, “Sistem Informasi Geografis Pemetaan Fasilitas Kesehatan di Kabupaten Bandung,” *Jurnal Kridatama Sains Dan Teknologi*, vol. 7, Mar. 2025, Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://jurnal.umnu.ac.id/index.php/kst/article/view/1523" target="_blank" rel="noopener">Lihat sumber ↗</a></li><li value="12">W. Ilmia Syifa Hafsari and O. Trihastuti Dyah Retnaningrum, “Analisis Spasial Kesiapan Fasilitas Kesehatan Di Wilayah Rawan Erupsi Gunung Raung Menggunakan K-Means Clustering,” *Jurnal Sistem Informasi Dan Teknik Komputer*, vol. 10, no. 2, 2025, Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://ejournal.catursakti.ac.id/index.php/simtek/article/view/1642" target="_blank" rel="noopener">Lihat sumber ↗</a></li><li value="13">GeoIT, “Batas Administrasi Kabupaten Blora.” Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://batas-admin.geoit.dev/" target="_blank" rel="noopener">Lihat sumber ↗</a></li><li value="14">Ade Rahayu, “Metode Penelitian dan Pengembangan (R&amp;D) : Pengertian, Jenis dan Tahapan,” *DIAJAR: Jurnal Pendidikan dan Pembelajaran*, vol. 4, no. 3, pp. 459–470, Jul. 2025, doi: 10.54259/diajar.v4i3.5092.</li><li value="15">Badan Pusat Statistik Kabupaten Blora, “Jumlah Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk, Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kecamatan di Kabupaten Blora, 2025.”</li><li value="16">Najwa Mahdewi Syahita, Bambang Agus Herlambang, and Ahmad Khoirul Anam, “Pemetaan Puskesmas dan Tenaga Kesehatan di Kabupaten Kendal Menggunakan SIG Tahun 2024,” *Jurnal Sains Student Research*, vol. 4, pp. 524–533, Feb. 2026, Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://ejurnal.kampusakademik.co.id/index.php/jssr/article/download/8113/7016/30106" target="_blank" rel="noopener">Lihat sumber ↗</a></li><li value="17">R. C. Maulidayah, A. Setiawan, H. A. Firdaus, S. N. Khaerunisa, and N. S. Azzahra, “Implementasi GIS Dalam Monitoring Sebaran Fasilitas Layanan Kesehatan di Kabupaten Bandung,” *Jurnal Penelitian Inovatif*, vol. 6, no. 1, pp. 845–860, Feb. 2026, doi: 10.54082/jupin.2319.</li><li value="18">S. M. Utomo, S. Mulyo, U. Bambang, A. Herlambang, and A. K. Anam, “Sistem Informasi Geografis Persebaran Tenaga Kesehatan Kota Yogyakarta Tahun 2024,” *Jurnal Multidisiplin Ilmu Akademik*, vol. 3, no. 1, pp. 599–608, Feb. 2026, doi: 10.61722/jmia.v3i1.8112.</li><li value="19">S. D. C. Silalahi, M. Azharuadin, R. D. M. Sihombing, W. E. Khasanah, and R. J. Sianipar, “Analisis Hotspot Cluster: Tinjauan Pola Spasial dari Ketersediaan Fasilitas Kesehatan dan Penduduk di Kalimantan Indonesia,” *Jurnal Pendidikan Geografi Undiksha*, vol. 12, no. 3, pp. 341–351, Dec. 2024, doi: 10.23887/jjpg.v12i3.83398.</li><li value="20">A. Junarius Tahu, Y. Oktaviana Legu Rema, S. Septian Manek, P. Studi Teknologi Informasi, U. Timor, and N. Tenggara Timur, “Pengembangan Sistem Informasi Geografis Pemetaan Penyakit Demam Berdarah di Kabupaten Malaka Menggunakan Metode RAD,” Sep. 2025. Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://e-journals.unmul.ac.id/index.php/INF/article/view/19552" target="_blank" rel="noopener">Lihat sumber ↗</a></li><li value="21">Mochamad Raihan Arifin *et al.*, “Polarisasi Akses Ke Layanan Kesehatan Berdasarkan Pola Sosialekonomi Dan Geografi Di Kota Bekasi,” *Jurnal Spasial*, vol. 12, 2025, Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://ejournal.upgrisba.ac.id/index.php/spasial/article/download/11368/4514" target="_blank" rel="noopener">Lihat sumber ↗</a></li><li value="22">Y. D. B. Manullang, N. G. Laia, W. K. Shabrina, S. N. Aprilia, and V. I. Girsang, “Analisis Spasial Kejadian Malaria Ditinjau dari Kepadatan Penduduk, Akses Sanitasi Layak, dan Ketersediaan Fasilitas Kesehatan di Kabupaten Kota Provinsi Sumatera Utara,” *SEHATI: Jurnal Kesehatan*, vol. 5, no. 2, pp. 188–196, Aug. 2025, doi: 10.52364/sehati.v5i2.105.</li><li value="23">E. D. Absharina, A. H. Wardhani, R. Astuti, M. S. Ramadhan, and W. Widodo, “Pemetaan Persebaran Rumah Sakit Menggunakan Sistem Informasi Geografis (SIG) di Kota Palembang,” *Jurnal Komputer Teknologi Informasi Sistem Informasi (JUKTISI)*, vol. 4, no. 1, pp. 247–253, Jun. 2025, doi: 10.62712/juktisi.v4i1.387.</li><li value="24">Badan Pusat Statistik Kabupaten Blora, “Kabupaten Blora Dalam Angka Blora Regency In Figures Badan Pusat Statistik Kabupaten Blora Bps-Statistics Of Blora Regency,” 2025. Accessed: Nov. 22, 2026. [Online]. Available: <a href="https://blorakab.bps.go.id/id/publication/2025/02/28/0bde16efad61f2545729a0ad/lapor.go.id" target="_blank" rel="noopener">Lihat sumber ↗</a></li></ol></section>
+</div></main>
+<!-- Footer Start -->
+<footer class="kaki"><div class="container">
+<div class="kaki-isi">
+<div><h4><i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health</h4><p>Peta interaktif persebaran fasilitas kesehatan di Kabupaten Blora, Jawa Tengah.</p></div>
+<div><h5>Jelajahi</h5><ul class="dua"><li><a href="index.html">Beranda</a></li><li><a href="peta_persebaran.html">Peta Sebaran</a></li><li><a href="data_kecamatan.html">Data Kecamatan</a></li><li><a href="statistik.html">Statistik</a></li><li><a href="sumber_data.html">Sumber Data</a></li><li><a href="metodologi.html">Metodologi</a></li><li><a href="kontak.html">Kontak</a></li></ul></div>
+<div><h5>Kontak</h5><ul><li><i class="fas fa-map-marker-alt me-2"></i>Kabupaten Blora, Jawa Tengah</li><li><i class="fas fa-envelope me-2"></i><a href="mailto:luriyantinovikaps@gmail.com">luriyantinovikaps@gmail.com</a></li></ul></div>
+</div>
+<p class="kaki-cipta">© WebGIS Blora Health. Hak cipta dilindungi.</p>
+</div></footer>
+<a href="#" class="back-to-top ke-atas" aria-label="Kembali ke atas">↑</a>
+<script src="js/umum.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
