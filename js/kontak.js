@@ -1,4 +1,3 @@
-// Data kontak diambil dari tulisan di kontak.html, jadi cukup edit file itu saja
 const teks = id => document.getElementById(id).textContent.trim();
 const nilai = id => document.getElementById(id).value.trim();
 

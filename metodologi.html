@@ -18,8 +18,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
 
     <!-- Libraries Stylesheet -->
-    
-    
+
 
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -29,70 +28,303 @@
     <link href="css/modern.css" rel="stylesheet">
     <link href="css/halaman.css" rel="stylesheet">
 </head>
+
 <body class="inner">
-<nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
-            <a href="index.html" class="navbar-brand p-0">
-                <span class="h3 text-primary m-0">
-                    <i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health
-                </span>
-            </a>
 
-            <button class="navbar-toggler" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
-                    aria-controls="navbarCollapse" aria-expanded="false"
-                    aria-label="Buka menu navigasi">
-                <span class="fa fa-bars"></span>
-            </button>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
 
-            <div class="collapse navbar-collapse" id="navbarCollapse">
-                <div class="navbar-nav ms-auto py-0">
-                    <a href="index.html" class="nav-item nav-link">Beranda</a>
-                    <a href="peta_persebaran.html" class="nav-item nav-link">Peta Sebaran</a>
+        <a href="index.html" class="navbar-brand p-0">
+            <span class="h3 text-primary m-0">
+                <i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health
+            </span>
+        </a>
 
-                    <div class="nav-item dropdown">
-                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Data</a>
-                        <div class="dropdown-menu m-0">
-                            <a href="data_kecamatan.html" class="dropdown-item">Data Kecamatan</a>
-                            <a href="statistik.html" class="dropdown-item">Statistik</a>
-                        </div>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+                aria-controls="navbarCollapse" aria-expanded="false"
+                aria-label="Buka menu navigasi">
+            <span class="fa fa-bars"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+
+            <div class="navbar-nav ms-auto py-0">
+
+                <a href="index.html" class="nav-item nav-link">Beranda</a>
+                <a href="peta_persebaran.html" class="nav-item nav-link">Peta Sebaran</a>
+
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                        Data
+                    </a>
+
+                    <div class="dropdown-menu m-0">
+                        <a href="data_kecamatan.html" class="dropdown-item">Data Kecamatan</a>
+                        <a href="statistik.html" class="dropdown-item">Statistik</a>
                     </div>
-
-                    <div class="nav-item dropdown">
-                        <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Informasi</a>
-                        <div class="dropdown-menu m-0">
-                            <a href="sumber_data.html" class="dropdown-item">Sumber Data</a>
-                            <a href="metodologi.html" class="dropdown-item active" aria-current="page">Metodologi</a>
-                        </div>
-                    </div>
-
-                    <a href="kontak.html" class="nav-item nav-link">Kontak</a>
                 </div>
 
-                <a href="data/peta_blora_health.zip" download
-                   class="btn btn-primary rounded-pill text-white py-2 px-4 ms-lg-3 mt-3 mt-lg-0">
-                    <i class="fas fa-download me-2"></i>Unduh Data</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">
+                        Informasi
+                    </a>
+
+                    <div class="dropdown-menu m-0">
+                        <a href="sumber_data.html" class="dropdown-item">Sumber Data</a>
+                        <a href="metodologi.html" class="dropdown-item active" aria-current="page">Metodologi</a>
+                    </div>
+                </div>
+
+                <a href="kontak.html" class="nav-item nav-link">Kontak</a>
+
             </div>
-        </nav>
-<header class="page-banner"><div class="container">
-<ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Beranda</a></li><li class="breadcrumb-item active">Metodologi</li></ol>
-<h1>Metode dan tahapan penelitian</h1><p>Jenis penelitian, data, dan tahapan penyusunan peta serta WebGIS Blora Health.</p></div></header>
-<main class="page-body"><div class="container">
-<section class="blok"><h2>Gambaran penelitian</h2><div class="row g-3 mt-1"><div class="col-md-4"><div class="panel"><h3>Jenis dan metode</h3><p class="mb-0"><em>Research and Development</em> (R&amp;D) dengan pendekatan deskriptif kuantitatif.</p></div></div><div class="col-md-4"><div class="panel"><h3>Lokasi</h3><p class="mb-0">Kabupaten Blora, Jawa Tengah, dengan 16 kecamatan sebagai unit analisis.</p></div></div><div class="col-md-4"><div class="panel"><h3>Pengumpulan data</h3><p class="mb-0">Studi dokumentasi: menelaah publikasi dan tabel statistik BPS serta sumber pendukung.</p></div></div></div></section><section class="blok"><h2>Data yang digunakan</h2><div class="tabel-wrap"><table class="tabel"><thead><tr><th>Jenis data</th><th>Isi</th><th>Sumber</th></tr></thead><tbody><tr><td>Spasial</td><td>Batas administrasi kecamatan</td><td>GeoIT</td></tr><tr><td>Nonspasial</td><td>Jumlah fasilitas kesehatan dan desa/kelurahan yang memiliki sarana kesehatan, tahun 2025</td><td>BPS Kabupaten Blora</td></tr><tr><td>Nonspasial</td><td>Jumlah penduduk dan kepadatan penduduk, tahun 2025</td><td>BPS Kabupaten Blora</td></tr></tbody></table></div></section><section class="blok"><div class="row g-4"><div class="col-lg-8"><h2 class="h4 fw-bold mb-3">Tahapan penelitian</h2><div class="panel"><ol class="tahapan"><li><h3>Identifikasi masalah</h3><p>Mengidentifikasi permasalahan persebaran fasilitas kesehatan dan kepadatan penduduk di Kabupaten Blora sebagai dasar penyusunan peta tematik berbasis SIG.</p></li><li><h3>Pengumpulan data</h3><p>Mengumpulkan data jumlah fasilitas kesehatan, desa/kelurahan yang memiliki sarana kesehatan, jumlah penduduk, kepadatan penduduk, dan batas administrasi Kabupaten Blora.</p></li><li><h3>Persiapan data</h3><p>Memeriksa dan mengelompokkan data berdasarkan kecamatan, menyesuaikan format tabel, memeriksa kelengkapan atribut, serta menyamakan nama kecamatan pada data spasial dan nonspasial.</p></li><li><h3>Pengolahan data spasial dan nonspasial</h3><p>Menggabungkan batas administrasi kecamatan dengan atribut fasilitas kesehatan dan kependudukan menggunakan QGIS.</p></li><li><h3>Analisis dan klasifikasi data</h3><p>Menganalisis jumlah fasilitas kesehatan dan kepadatan penduduk pada setiap kecamatan. Kelas kepadatan mengikuti legenda peta QGIS yang digunakan, yaitu rendah, sedang, tinggi, dan paling tinggi. Data fasilitas dan sarana dianalisis berdasarkan jenis serta jumlahnya.</p></li><li><h3>Pembuatan peta tematik</h3><p>Menyusun peta persebaran fasilitas kesehatan, sarana kesehatan, dan kepadatan penduduk Kabupaten Blora tahun 2025 dengan simbol dan warna sesuai tema masing-masing.</p></li><li><h3>Pengembangan dan penyajian WebGIS</h3><p>Menyajikan peta dan informasi penelitian melalui WebGIS Blora Health agar dapat diakses melalui halaman web.</p></li></ol></div></div><div class="col-lg-4"><h2 class="h4 fw-bold mb-3">Perangkat</h2><div class="panel" style="height:auto"><h3>QGIS</h3><p>Pengolahan data spasial dan pembuatan peta tematik.</p><h3>WebGIS</h3><p class="mb-0">Peta interaktif hasil ekspor QGIS disajikan lewat halaman web.</p></div></div></div></section>
-</div></main>
-<!-- Footer Start -->
-<footer class="kaki"><div class="container">
-<div class="kaki-isi">
-<div><h4><i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health</h4><p>Peta interaktif persebaran fasilitas kesehatan di Kabupaten Blora, Jawa Tengah.</p></div>
-<div><h5>Jelajahi</h5><ul class="dua"><li><a href="index.html">Beranda</a></li><li><a href="peta_persebaran.html">Peta Sebaran</a></li><li><a href="data_kecamatan.html">Data Kecamatan</a></li><li><a href="statistik.html">Statistik</a></li><li><a href="sumber_data.html">Sumber Data</a></li><li><a href="metodologi.html">Metodologi</a></li><li><a href="kontak.html">Kontak</a></li></ul></div>
-<div><h5>Kontak</h5><ul><li><i class="fas fa-map-marker-alt me-2"></i>Kabupaten Blora, Jawa Tengah</li><li><i class="fas fa-envelope me-2"></i><a href="mailto:luriyantinovikaps@gmail.com">luriyantinovikaps@gmail.com</a></li></ul></div>
-</div>
-<p class="kaki-cipta">© WebGIS Blora Health. Hak cipta dilindungi.</p>
-</div></footer>
-<a href="#" class="back-to-top ke-atas" aria-label="Kembali ke atas">↑</a>
-<script src="js/umum.js"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+            <a href="data/peta_blora_health.zip" download
+               class="btn btn-primary rounded-pill text-white py-2 px-4 ms-lg-3 mt-3 mt-lg-0">
+                <i class="fas fa-download me-2"></i>Unduh Peta
+            </a>
 
+        </div>
+    </nav>
+
+    <header class="page-banner">
+        <div class="container">
+
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="index.html">Beranda</a>
+                </li>
+                <li class="breadcrumb-item active">Metodologi</li>
+            </ol>
+
+            <h1>Metode dan tahapan penelitian</h1>
+            <p>Jenis penelitian, data, dan tahapan penyusunan peta serta WebGIS Blora Health.</p>
+
+        </div>
+    </header>
+
+    <main class="page-body">
+        <div class="container">
+
+            <section class="blok">
+                <h2>Gambaran penelitian</h2>
+
+                <div class="row g-3 mt-1">
+
+                    <div class="col-md-4">
+                        <div class="panel">
+                            <h3>Jenis dan metode</h3>
+                            <p class="mb-0">
+                                <em>Research and Development</em> (R&amp;D) dengan pendekatan deskriptif kuantitatif.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="panel">
+                            <h3>Lokasi</h3>
+                            <p class="mb-0">
+                                Kabupaten Blora, Jawa Tengah, dengan 16 kecamatan sebagai unit analisis.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="panel">
+                            <h3>Pengumpulan data</h3>
+                            <p class="mb-0">
+                                Studi dokumentasi: menelaah publikasi dan tabel statistik BPS serta sumber pendukung.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="blok">
+                <h2>Data yang digunakan</h2>
+
+                <div class="tabel-wrap">
+                    <table class="tabel">
+
+                        <thead>
+                            <tr>
+                                <th>Jenis data</th>
+                                <th>Isi</th>
+                                <th>Sumber</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Spasial</td>
+                                <td>Batas administrasi wilayah (kecamatan) Kabupaten Blora</td>
+                                <td>GeoIT</td>
+                            </tr>
+
+                            <tr>
+                                <td>Nonspasial</td>
+                                <td>Jumlah fasilitas kesehatan dan desa/kelurahan yang memiliki sarana kesehatan, tahun 2025</td>
+                                <td>BPS Kabupaten Blora</td>
+                            </tr>
+                            
+                            <tr>
+                                <td>Nonspasial</td>
+                                <td>Jumlah desa/kelurahan yang memiliki sarana kesehatan menurut kecamatan, tahun 2025</td>
+                                <td>BPS Kabupaten Blora</td>
+                            </tr>
+
+                            <tr>
+                                <td>Nonspasial</td>
+                                <td>Jumlah penduduk, laju pertumbuhan penduduk, distribusi persentase penduduk, kepadatan penduduk, dan rasio jenis kelamin menurut kecamatan, tahun 2025</td>
+                                <td>BPS Kabupaten Blora</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+            </section>
+
+            <section class="blok">
+
+                <div class="row g-4">
+
+                    <div class="col-lg-8">
+                        <h2 class="h4 fw-bold mb-3">Tahapan penelitian</h2>
+
+                        <div class="panel">
+                            <ol class="tahapan">
+
+                                <li>
+                                    <h3>Identifikasi masalah</h3>
+                                    <p>
+                                        Mengidentifikasi permasalahan persebaran fasilitas kesehatan dan kepadatan penduduk di Kabupaten Blora sebagai dasar penyusunan peta tematik berbasis SIG.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <h3>Pengumpulan data</h3>
+                                    <p>
+                                        Mengumpulkan data jumlah fasilitas kesehatan, desa/kelurahan yang memiliki sarana kesehatan, jumlah penduduk, kepadatan penduduk, dan batas administrasi Kabupaten Blora.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <h3>Persiapan data</h3>
+                                    <p>
+                                        Memeriksa dan mengelompokkan data berdasarkan kecamatan, menyesuaikan format tabel, memeriksa kelengkapan atribut, serta menyamakan nama kecamatan pada data spasial dan nonspasial.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <h3>Pengolahan data spasial dan nonspasial</h3>
+                                    <p>
+                                        Menggabungkan batas administrasi kecamatan dengan atribut fasilitas kesehatan dan kependudukan menggunakan QGIS.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <h3>Analisis dan klasifikasi data</h3>
+                                    <p>
+                                        Menganalisis jumlah fasilitas kesehatan dan kepadatan penduduk pada setiap kecamatan. Kelas kepadatan mengikuti legenda peta QGIS yang digunakan, yaitu rendah, sedang, tinggi, dan paling tinggi. Data fasilitas dan sarana dianalisis berdasarkan jenis serta jumlahnya.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <h3>Pembuatan peta tematik</h3>
+                                    <p>
+                                        Menyusun peta persebaran fasilitas kesehatan, sarana kesehatan, dan kepadatan penduduk Kabupaten Blora tahun 2025 dengan simbol dan warna sesuai tema masing-masing.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <h3>Pengembangan dan penyajian WebGIS</h3>
+                                    <p>
+                                        Menyajikan peta dan informasi penelitian melalui WebGIS Blora Health agar dapat diakses melalui halaman web.
+                                    </p>
+                                </li>
+
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <h2 class="h4 fw-bold mb-3">Perangkat</h2>
+
+                        <div class="panel" style="height:auto">
+
+                            <h3>QGIS</h3>
+                            <p>Pengolahan data spasial dan pembuatan peta tematik.</p>
+
+                            <h3>WebGIS</h3>
+                            <p class="mb-0">Peta interaktif hasil ekspor QGIS disajikan lewat halaman web.</p>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer Start -->
+    <footer class="kaki">
+        <div class="container">
+
+            <div class="kaki-isi">
+
+                <div>
+                    <h4>
+                        <i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health
+                    </h4>
+                    <p>Peta interaktif persebaran fasilitas kesehatan di Kabupaten Blora, Jawa Tengah.</p>
+                </div>
+
+                <div>
+                    <h5>Jelajahi</h5>
+
+                    <ul class="dua">
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="peta_persebaran.html">Peta Sebaran</a></li>
+                        <li><a href="data_kecamatan.html">Data Kecamatan</a></li>
+                        <li><a href="statistik.html">Statistik</a></li>
+                        <li><a href="sumber_data.html">Sumber Data</a></li>
+                        <li><a href="metodologi.html">Metodologi</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5>Kontak</h5>
+
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            Kabupaten Blora, Jawa Tengah
+                        </li>
+
+                        <li>
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="mailto:luriyantinovikaps@gmail.com">luriyantinovikaps@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <p class="kaki-cipta">© WebGIS Blora Health. Hak cipta dilindungi.</p>
+
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top ke-atas" aria-label="Kembali ke atas">↑</a>
+
+    <script src="js/umum.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
+

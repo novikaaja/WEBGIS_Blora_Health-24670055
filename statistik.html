@@ -18,8 +18,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
 
     <!-- Libraries Stylesheet -->
-    
-    
+
 
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -29,72 +28,256 @@
     <link href="css/modern.css" rel="stylesheet">
     <link href="css/halaman.css" rel="stylesheet">
 </head>
+
 <body class="inner">
-<nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
-            <a href="index.html" class="navbar-brand p-0">
-                <span class="h3 text-primary m-0">
-                    <i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health
-                </span>
-            </a>
 
-            <button class="navbar-toggler" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
-                    aria-controls="navbarCollapse" aria-expanded="false"
-                    aria-label="Buka menu navigasi">
-                <span class="fa fa-bars"></span>
-            </button>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
+        <a href="index.html" class="navbar-brand p-0">
+            <span class="h3 text-primary m-0">
+                <i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health
+            </span>
+        </a>
 
-            <div class="collapse navbar-collapse" id="navbarCollapse">
-                <div class="navbar-nav ms-auto py-0">
-                    <a href="index.html" class="nav-item nav-link">Beranda</a>
-                    <a href="peta_persebaran.html" class="nav-item nav-link">Peta Sebaran</a>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+                aria-controls="navbarCollapse" aria-expanded="false"
+                aria-label="Buka menu navigasi">
+            <span class="fa fa-bars"></span>
+        </button>
 
-                    <div class="nav-item dropdown">
-                        <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Data</a>
-                        <div class="dropdown-menu m-0">
-                            <a href="data_kecamatan.html" class="dropdown-item">Data Kecamatan</a>
-                            <a href="statistik.html" class="dropdown-item active" aria-current="page">Statistik</a>
-                        </div>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto py-0">
+                <a href="index.html" class="nav-item nav-link">Beranda</a>
+                <a href="peta_persebaran.html" class="nav-item nav-link">Peta Sebaran</a>
+
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Data</a>
+
+                    <div class="dropdown-menu m-0">
+                        <a href="data_kecamatan.html" class="dropdown-item">Data Kecamatan</a>
+                        <a href="statistik.html" class="dropdown-item active" aria-current="page">Statistik</a>
                     </div>
-
-                    <div class="nav-item dropdown">
-                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Informasi</a>
-                        <div class="dropdown-menu m-0">
-                            <a href="sumber_data.html" class="dropdown-item">Sumber Data</a>
-                            <a href="metodologi.html" class="dropdown-item">Metodologi</a>
-                        </div>
-                    </div>
-
-                    <a href="kontak.html" class="nav-item nav-link">Kontak</a>
                 </div>
 
-                <a href="data/peta_blora_health.zip" download
-                   class="btn btn-primary rounded-pill text-white py-2 px-4 ms-lg-3 mt-3 mt-lg-0">
-                    <i class="fas fa-download me-2"></i>Unduh Data</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Informasi</a>
+
+                    <div class="dropdown-menu m-0">
+                        <a href="sumber_data.html" class="dropdown-item">Sumber Data</a>
+                        <a href="metodologi.html" class="dropdown-item">Metodologi</a>
+                    </div>
+                </div>
+
+                <a href="kontak.html" class="nav-item nav-link">Kontak</a>
             </div>
-        </nav>
-<header class="page-banner"><div class="container">
-<ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Beranda</a></li><li class="breadcrumb-item active">Statistik</li></ol>
-<h1>Statistik fasilitas kesehatan</h1><p>Perbandingan fasilitas kesehatan dan kepadatan penduduk antar kecamatan di Kabupaten Blora tahun 2025.</p></div></header>
-<main class="page-body"><div class="container">
-<section class="blok"><h2>Ringkasan kabupaten</h2><p>Jumlah dari 16 kecamatan pada tahun 2025.</p><div class="row g-3"><div class="col-6 col-md-4 col-xl-2"><div class="angka"><strong>10</strong><span>Rumah sakit umum</span></div></div><div class="col-6 col-md-4 col-xl-2"><div class="angka"><strong>0</strong><span>Rumah sakit khusus</span></div></div><div class="col-6 col-md-4 col-xl-2"><div class="angka"><strong>16</strong><span>Puskesmas rawat inap</span></div></div><div class="col-6 col-md-4 col-xl-2"><div class="angka"><strong>10</strong><span>Puskesmas non rawat inap</span></div></div><div class="col-6 col-md-4 col-xl-2"><div class="angka"><strong>39</strong><span>Klinik pratama</span></div></div><div class="col-6 col-md-4 col-xl-2"><div class="angka"><strong>1.313</strong><span>Posyandu</span></div></div></div></section><section class="blok"><h2>Fasilitas kesehatan</h2><p>Posyandu ditampilkan terpisah karena jumlahnya jauh lebih besar daripada fasilitas lain.</p><div class="row g-4"><div class="col-lg-8"><div class="panel"><h3>Fasilitas per kecamatan</h3><p>Rumah sakit, puskesmas, dan klinik pratama.</p><div class="grafik tinggi"><canvas id="g-fasilitas" role="img" aria-label="Fasilitas per kecamatan"></canvas></div></div></div><div class="col-lg-4"><div class="panel"><h3>Komposisi jenis fasilitas</h3><p>Tanpa posyandu.</p><div class="grafik "><canvas id="g-jenis" role="img" aria-label="Komposisi jenis fasilitas"></canvas></div></div></div><div class="col-12"><div class="panel"><h3>Posyandu per kecamatan</h3><p>Diurutkan dari yang terbanyak.</p><div class="grafik "><canvas id="g-posyandu" role="img" aria-label="Posyandu per kecamatan"></canvas></div></div></div></div></section><section class="blok"><h2>Penduduk dan sarana kesehatan</h2><p>Bandingkan kepadatan penduduk dengan ketersediaan sarana.</p><div class="row g-4"><div class="col-lg-6"><div class="panel"><h3>Kepadatan penduduk</h3><p>Jiwa per km².</p><div class="grafik tinggi"><canvas id="g-kepadatan" role="img" aria-label="Kepadatan penduduk"></canvas></div></div></div><div class="col-lg-6"><div class="panel"><h3>Desa/kelurahan yang memiliki sarana</h3><p>Jumlah desa/kelurahan menurut jenis sarana, se-kabupaten.</p><div class="grafik tinggi"><canvas id="g-sarana" role="img" aria-label="Desa/kelurahan yang memiliki sarana"></canvas></div></div></div></div></section>
-</div></main>
-<!-- Footer Start -->
-<footer class="kaki"><div class="container">
-<div class="kaki-isi">
-<div><h4><i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health</h4><p>Peta interaktif persebaran fasilitas kesehatan di Kabupaten Blora, Jawa Tengah.</p></div>
-<div><h5>Jelajahi</h5><ul class="dua"><li><a href="index.html">Beranda</a></li><li><a href="peta_persebaran.html">Peta Sebaran</a></li><li><a href="data_kecamatan.html">Data Kecamatan</a></li><li><a href="statistik.html">Statistik</a></li><li><a href="sumber_data.html">Sumber Data</a></li><li><a href="metodologi.html">Metodologi</a></li><li><a href="kontak.html">Kontak</a></li></ul></div>
-<div><h5>Kontak</h5><ul><li><i class="fas fa-map-marker-alt me-2"></i>Kabupaten Blora, Jawa Tengah</li><li><i class="fas fa-envelope me-2"></i><a href="mailto:luriyantinovikaps@gmail.com">luriyantinovikaps@gmail.com</a></li></ul></div>
-</div>
-<p class="kaki-cipta">© WebGIS Blora Health. Hak cipta dilindungi.</p>
-</div></footer>
-<a href="#" class="back-to-top ke-atas" aria-label="Kembali ke atas">↑</a>
-<script src="js/umum.js"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+            <a href="data/peta_blora_health.zip" download
+               class="btn btn-primary rounded-pill text-white py-2 px-4 ms-lg-3 mt-3 mt-lg-0">
+                <i class="fas fa-download me-2"></i>Unduh Peta
+            </a>
+        </div>
+    </nav>
 
-<script src="lib/chartjs/chart.umd.js"></script>
-<script src="js/data-statistik.js"></script>
-<script src="js/statistik.js"></script>
+    <header class="page-banner">
+        <div class="container">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="index.html">Beranda</a>
+                </li>
+                <li class="breadcrumb-item active">Statistik</li>
+            </ol>
+
+            <h1>Statistik fasilitas kesehatan</h1>
+            <p>Perbandingan fasilitas kesehatan dan kepadatan penduduk antar kecamatan di Kabupaten Blora tahun 2025.</p>
+        </div>
+    </header>
+
+    <main class="page-body">
+        <div class="container">
+
+            <section class="blok">
+                <h2>Ringkasan kabupaten</h2>
+                <p>Jumlah dari 16 kecamatan pada tahun 2025.</p>
+
+                <div class="row g-3">
+
+                    <div class="col-6 col-md-4 col-xl-2">
+                        <div class="angka">
+                            <strong>10</strong>
+                            <span>Rumah sakit umum</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-xl-2">
+                        <div class="angka">
+                            <strong>0</strong>
+                            <span>Rumah sakit khusus</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-xl-2">
+                        <div class="angka">
+                            <strong>16</strong>
+                            <span>Puskesmas rawat inap</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-xl-2">
+                        <div class="angka">
+                            <strong>10</strong>
+                            <span>Puskesmas non rawat inap</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-xl-2">
+                        <div class="angka">
+                            <strong>39</strong>
+                            <span>Klinik pratama</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-xl-2">
+                        <div class="angka">
+                            <strong>1.313</strong>
+                            <span>Posyandu</span>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="blok">
+                <h2>Fasilitas kesehatan</h2>
+                <p>Posyandu ditampilkan terpisah karena jumlahnya jauh lebih besar daripada fasilitas lain.</p>
+
+                <div class="row g-4">
+
+                    <div class="col-lg-8">
+                        <div class="panel">
+                            <h3>Fasilitas per kecamatan</h3>
+                            <p>Rumah sakit, puskesmas, dan klinik pratama.</p>
+
+                            <div class="grafik tinggi">
+                                <canvas id="g-fasilitas" role="img" aria-label="Fasilitas per kecamatan"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="panel">
+                            <h3>Komposisi jenis fasilitas</h3>
+                            <p>Tanpa posyandu.</p>
+
+                            <div class="grafik ">
+                                <canvas id="g-jenis" role="img" aria-label="Komposisi jenis fasilitas"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="panel">
+                            <h3>Posyandu per kecamatan</h3>
+                            <p>Diurutkan dari yang terbanyak.</p>
+
+                            <div class="grafik ">
+                                <canvas id="g-posyandu" role="img" aria-label="Posyandu per kecamatan"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="blok">
+                <h2>Penduduk dan sarana kesehatan</h2>
+                <p>Bandingkan kepadatan penduduk dengan ketersediaan sarana.</p>
+
+                <div class="row g-4">
+
+                    <div class="col-lg-6">
+                        <div class="panel">
+                            <h3>Kepadatan penduduk</h3>
+                            <p>Jiwa per km².</p>
+
+                            <div class="grafik tinggi">
+                                <canvas id="g-kepadatan" role="img" aria-label="Kepadatan penduduk"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="panel">
+                            <h3>Desa/kelurahan yang memiliki sarana</h3>
+                            <p>Jumlah desa/kelurahan menurut jenis sarana, se-kabupaten.</p>
+
+                            <div class="grafik tinggi">
+                                <canvas id="g-sarana" role="img" aria-label="Desa/kelurahan yang memiliki sarana"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer Start -->
+    <footer class="kaki">
+        <div class="container">
+
+            <div class="kaki-isi">
+
+                <div>
+                    <h4>
+                        <i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health
+                    </h4>
+                    <p>Peta interaktif persebaran fasilitas kesehatan di Kabupaten Blora, Jawa Tengah.</p>
+                </div>
+
+                <div>
+                    <h5>Jelajahi</h5>
+                    <ul class="dua">
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="peta_persebaran.html">Peta Sebaran</a></li>
+                        <li><a href="data_kecamatan.html">Data Kecamatan</a></li>
+                        <li><a href="statistik.html">Statistik</a></li>
+                        <li><a href="sumber_data.html">Sumber Data</a></li>
+                        <li><a href="metodologi.html">Metodologi</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5>Kontak</h5>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt me-2"></i>Kabupaten Blora, Jawa Tengah
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="mailto:luriyantinovikaps@gmail.com">luriyantinovikaps@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <p class="kaki-cipta">© WebGIS Blora Health. Hak cipta dilindungi.</p>
+
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top ke-atas" aria-label="Kembali ke atas">↑</a>
+
+    <script src="js/umum.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="lib/chartjs/chart.umd.js"></script>
+    <script src="js/data-statistik.js"></script>
+    <script src="js/statistik.js"></script>
+
 </body>
 </html>
+

@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="utf-8">
     <title>Data Kecamatan | WebGIS Blora Health</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="WebGIS, Blora, fasilitas kesehatan" name="keywords">
-    <meta content="Jumlah penduduk, fasilitas kesehatan, dan sarana kesehatan di setiap kecamatan di Kabupaten Blora." name="description">
+    <meta content="Jumlah penduduk, fasilitas kesehatan, dan sarana kesehatan di setiap kecamatan di Kabupaten Blora."
+        name="description">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
     <link href="lib/animate/animate.min.css" rel="stylesheet">
     <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
@@ -18,86 +22,637 @@
     <link href="css/modern.css" rel="stylesheet">
     <link href="css/halaman.css" rel="stylesheet">
 </head>
+
 <body class="inner">
-    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status"><span class="sr-only">Memuat...</span></div>
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status"><span
+                class="sr-only">Memuat...</span></div>
     </div>
 
     <div class="container-fluid position-relative p-0">
-    <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
-        <a href="index.html" class="navbar-brand p-0"><span class="h3 text-primary m-0"><i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health</span></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Buka menu navigasi"><span class="fa fa-bars"></span></button>
-        <div class="collapse navbar-collapse" id="navbarCollapse">
-            <div class="navbar-nav ms-auto py-0">
-                <a href="index.html" class="nav-item nav-link">Beranda</a>
-                <a href="peta_persebaran.html" class="nav-item nav-link">Peta Sebaran</a>
-                <div class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Data</a><div class="dropdown-menu m-0"><a href="data_kecamatan.html" class="dropdown-item active">Data Kecamatan</a><a href="statistik.html" class="dropdown-item">Statistik</a></div></div>
-                <div class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Informasi</a><div class="dropdown-menu m-0"><a href="sumber_data.html" class="dropdown-item">Sumber Data</a><a href="metodologi.html" class="dropdown-item">Metodologi</a></div></div>
-                <a href="kontak.html" class="nav-item nav-link">Kontak</a>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
+            <a href="index.html" class="navbar-brand p-0"><span class="h3 text-primary m-0"><i
+                        class="fas fa-heartbeat me-2"></i>WebGIS Blora Health</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+                aria-controls="navbarCollapse" aria-expanded="false" aria-label="Buka menu navigasi"><span
+                    class="fa fa-bars"></span></button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto py-0">
+                    <a href="index.html" class="nav-item nav-link">Beranda</a>
+                    <a href="peta_persebaran.html" class="nav-item nav-link">Peta Sebaran</a>
+                    <div class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle active"
+                            data-bs-toggle="dropdown">Data</a>
+                        <div class="dropdown-menu m-0"><a href="data_kecamatan.html" class="dropdown-item active">Data
+                                Kecamatan</a><a href="statistik.html" class="dropdown-item">Statistik</a></div>
+                    </div>
+                    <div class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle"
+                            data-bs-toggle="dropdown">Informasi</a>
+                        <div class="dropdown-menu m-0"><a href="sumber_data.html" class="dropdown-item">Sumber
+                                Data</a><a href="metodologi.html" class="dropdown-item">Metodologi</a></div>
+                    </div>
+                    <a href="kontak.html" class="nav-item nav-link">Kontak</a>
+                </div>
+                <a href="data/peta_blora_health.zip" download
+                    class="btn btn-primary rounded-pill text-white py-2 px-4 ms-lg-3 mt-3 mt-lg-0"><i
+                        class="fas fa-download me-2"></i>Unduh Peta</a>
             </div>
-            <a href="data/peta_blora_health.zip" download class="btn btn-primary rounded-pill text-white py-2 px-4 ms-lg-3 mt-3 mt-lg-0"><i class="fas fa-download me-2"></i>Unduh Data</a>
-        </div>
-    </nav>
-</div>
+        </nav>
+    </div>
 
-    <header class="page-banner"><div class="container">
-<ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Beranda</a></li><li class="breadcrumb-item active">Data Kecamatan</li></ol>
-<h1>Data Kecamatan Kabupaten Blora</h1><p>Tabel penduduk, fasilitas, dan sarana kesehatan per kecamatan tahun 2025.</p></div></header>
+    <header class="page-banner">
+        <div class="container">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Beranda</a></li>
+                <li class="breadcrumb-item active">Data Kecamatan</li>
+            </ol>
+            <h1>Data Kecamatan Kabupaten Blora</h1>
+            <p>Tabel penduduk, fasilitas, dan sarana kesehatan per kecamatan tahun 2025.</p>
+        </div>
+    </header>
     <div class="container-fluid py-5">
         <div class="container py-4">
             <ul class="wow fadeInUp nav nav-pills mb-4" role="tablist" data-wow-delay="0.1s">
-                <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#pane-penduduk" type="button" role="tab">Jumlah Penduduk</button></li>
-                <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-fasilitas" type="button" role="tab">Fasilitas Kesehatan</button></li>
-                <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-sarana" type="button" role="tab">Sarana Kesehatan</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill"
+                        data-bs-target="#pane-penduduk" type="button" role="tab">Jumlah Penduduk</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill"
+                        data-bs-target="#pane-fasilitas" type="button" role="tab">Fasilitas Kesehatan</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill"
+                        data-bs-target="#pane-sarana" type="button" role="tab">Sarana Kesehatan</button></li>
             </ul>
             <div class="wow fadeInUp row g-3 mb-4 align-items-center" data-wow-delay="0.2s">
-                <div class="col-md-6"><input type="search" id="cari-kecamatan" class="form-control" placeholder="Cari kecamatan" aria-label="Cari kecamatan"></div>
-                <div class="col-md-6 text-md-end"><button type="button" id="unduh-csv" class="btn btn-primary rounded-pill text-white py-2 px-4"><i class="fas fa-download me-2"></i>Unduh CSV</button></div>
+                <div class="col-md-6"><input type="search" id="cari-kecamatan" class="form-control"
+                        placeholder="Cari kecamatan" aria-label="Cari kecamatan"></div>
+                <div class="col-md-6 text-md-end"><button type="button" id="unduh-csv"
+                        class="btn btn-primary rounded-pill text-white py-2 px-4"><i
+                            class="fas fa-download me-2"></i>Unduh CSV</button></div>
             </div>
             <div class="wow fadeInUp tab-content" data-wow-delay="0.3s">
-                <div class="tab-pane fade show active" id="pane-penduduk" role="tabpanel" data-file="data_penduduk_kecamatan.csv">
+                <div class="tab-pane fade show active" id="pane-penduduk" role="tabpanel"
+                    data-file="data_penduduk_kecamatan.csv">
                     <div class="table-responsive">
                         <table class="table table-striped table-hover align-middle">
-                            <thead class="table-primary"><tr><th>Kecamatan</th><th class="text-end">Jumlah Penduduk (Ribu)</th><th class="text-end">Laju Pertumbuhan per Tahun (%)</th><th class="text-end">Persentase Penduduk (%)</th><th class="text-end">Kepadatan (per km²)</th><th class="text-end">Rasio Jenis Kelamin</th></tr></thead>
-                            <tbody><tr><td>Jati</td><td class="text-end">51.3</td><td class="text-end">0.78</td><td class="text-end">5.61</td><td class="text-end">238</td><td class="text-end">101.3</td></tr><tr><td>Randublatung</td><td class="text-end">79.7</td><td class="text-end">0.49</td><td class="text-end">8.71</td><td class="text-end">338</td><td class="text-end">98.9</td></tr><tr><td>Kradenan</td><td class="text-end">42.3</td><td class="text-end">0.57</td><td class="text-end">4.63</td><td class="text-end">378</td><td class="text-end">99.3</td></tr><tr><td>Kedungtuban</td><td class="text-end">59.2</td><td class="text-end">0.56</td><td class="text-end">6.48</td><td class="text-end">546</td><td class="text-end">101.5</td></tr><tr><td>Cepu</td><td class="text-end">78.7</td><td class="text-end">0.55</td><td class="text-end">8.61</td><td class="text-end">1604</td><td class="text-end">97.5</td></tr><tr><td>Sambong</td><td class="text-end">29.2</td><td class="text-end">0.93</td><td class="text-end">3.19</td><td class="text-end">284</td><td class="text-end">99.9</td></tr><tr><td>Jiken</td><td class="text-end">39</td><td class="text-end">0.31</td><td class="text-end">4.26</td><td class="text-end">236</td><td class="text-end">100</td></tr><tr><td>Bogorejo</td><td class="text-end">25.5</td><td class="text-end">0.51</td><td class="text-end">2.79</td><td class="text-end">419</td><td class="text-end">99.1</td></tr><tr><td>Jepon</td><td class="text-end">64.9</td><td class="text-end">0.61</td><td class="text-end">7.1</td><td class="text-end">545</td><td class="text-end">101.5</td></tr><tr><td>Kota Blora</td><td class="text-end">95.5</td><td class="text-end">0.36</td><td class="text-end">10.45</td><td class="text-end">1320</td><td class="text-end">98</td></tr><tr><td>Banjarejo</td><td class="text-end">65</td><td class="text-end">0.81</td><td class="text-end">7.11</td><td class="text-end">588</td><td class="text-end">101.9</td></tr><tr><td>Tunjungan</td><td class="text-end">49.7</td><td class="text-end">0.64</td><td class="text-end">5.44</td><td class="text-end">556</td><td class="text-end">98.4</td></tr><tr><td>Japah</td><td class="text-end">36.4</td><td class="text-end">0.56</td><td class="text-end">3.98</td><td class="text-end">282</td><td class="text-end">99.5</td></tr><tr><td>Ngawen</td><td class="text-end">63.1</td><td class="text-end">0.73</td><td class="text-end">6.9</td><td class="text-end">601</td><td class="text-end">100.7</td></tr><tr><td>Kunduran</td><td class="text-end">68.5</td><td class="text-end">0.63</td><td class="text-end">7.49</td><td class="text-end">549</td><td class="text-end">100.5</td></tr><tr><td>Todanan</td><td class="text-end">66.3</td><td class="text-end">0.91</td><td class="text-end">7.25</td><td class="text-end">426</td><td class="text-end">102.4</td></tr></tbody>
-                            <tfoot><tr class="table-light fw-bold"><td>Kabupaten Blora</td><td class="text-end">914.2</td><td class="text-end">0.61</td><td class="text-end">100</td><td class="text-end">467</td><td class="text-end">100</td></tr></tfoot>
+                            <thead class="table-primary">
+                                <tr>
+                                    <th>Kecamatan</th>
+                                    <th class="text-end">Jumlah Penduduk (Ribu)</th>
+                                    <th class="text-end">Laju Pertumbuhan per Tahun (%)</th>
+                                    <th class="text-end">Persentase Penduduk (%)</th>
+                                    <th class="text-end">Kepadatan (per km²)</th>
+                                    <th class="text-end">Rasio Jenis Kelamin</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Jati</td>
+                                    <td class="text-end">51.3</td>
+                                    <td class="text-end">0.78</td>
+                                    <td class="text-end">5.61</td>
+                                    <td class="text-end">238</td>
+                                    <td class="text-end">101.3</td>
+                                </tr>
+                                <tr>
+                                    <td>Randublatung</td>
+                                    <td class="text-end">79.7</td>
+                                    <td class="text-end">0.49</td>
+                                    <td class="text-end">8.71</td>
+                                    <td class="text-end">338</td>
+                                    <td class="text-end">98.9</td>
+                                </tr>
+                                <tr>
+                                    <td>Kradenan</td>
+                                    <td class="text-end">42.3</td>
+                                    <td class="text-end">0.57</td>
+                                    <td class="text-end">4.63</td>
+                                    <td class="text-end">378</td>
+                                    <td class="text-end">99.3</td>
+                                </tr>
+                                <tr>
+                                    <td>Kedungtuban</td>
+                                    <td class="text-end">59.2</td>
+                                    <td class="text-end">0.56</td>
+                                    <td class="text-end">6.48</td>
+                                    <td class="text-end">546</td>
+                                    <td class="text-end">101.5</td>
+                                </tr>
+                                <tr>
+                                    <td>Cepu</td>
+                                    <td class="text-end">78.7</td>
+                                    <td class="text-end">0.55</td>
+                                    <td class="text-end">8.61</td>
+                                    <td class="text-end">1604</td>
+                                    <td class="text-end">97.5</td>
+                                </tr>
+                                <tr>
+                                    <td>Sambong</td>
+                                    <td class="text-end">29.2</td>
+                                    <td class="text-end">0.93</td>
+                                    <td class="text-end">3.19</td>
+                                    <td class="text-end">284</td>
+                                    <td class="text-end">99.9</td>
+                                </tr>
+                                <tr>
+                                    <td>Jiken</td>
+                                    <td class="text-end">39</td>
+                                    <td class="text-end">0.31</td>
+                                    <td class="text-end">4.26</td>
+                                    <td class="text-end">236</td>
+                                    <td class="text-end">100</td>
+                                </tr>
+                                <tr>
+                                    <td>Bogorejo</td>
+                                    <td class="text-end">25.5</td>
+                                    <td class="text-end">0.51</td>
+                                    <td class="text-end">2.79</td>
+                                    <td class="text-end">419</td>
+                                    <td class="text-end">99.1</td>
+                                </tr>
+                                <tr>
+                                    <td>Jepon</td>
+                                    <td class="text-end">64.9</td>
+                                    <td class="text-end">0.61</td>
+                                    <td class="text-end">7.1</td>
+                                    <td class="text-end">545</td>
+                                    <td class="text-end">101.5</td>
+                                </tr>
+                                <tr>
+                                    <td>Kota Blora</td>
+                                    <td class="text-end">95.5</td>
+                                    <td class="text-end">0.36</td>
+                                    <td class="text-end">10.45</td>
+                                    <td class="text-end">1320</td>
+                                    <td class="text-end">98</td>
+                                </tr>
+                                <tr>
+                                    <td>Banjarejo</td>
+                                    <td class="text-end">65</td>
+                                    <td class="text-end">0.81</td>
+                                    <td class="text-end">7.11</td>
+                                    <td class="text-end">588</td>
+                                    <td class="text-end">101.9</td>
+                                </tr>
+                                <tr>
+                                    <td>Tunjungan</td>
+                                    <td class="text-end">49.7</td>
+                                    <td class="text-end">0.64</td>
+                                    <td class="text-end">5.44</td>
+                                    <td class="text-end">556</td>
+                                    <td class="text-end">98.4</td>
+                                </tr>
+                                <tr>
+                                    <td>Japah</td>
+                                    <td class="text-end">36.4</td>
+                                    <td class="text-end">0.56</td>
+                                    <td class="text-end">3.98</td>
+                                    <td class="text-end">282</td>
+                                    <td class="text-end">99.5</td>
+                                </tr>
+                                <tr>
+                                    <td>Ngawen</td>
+                                    <td class="text-end">63.1</td>
+                                    <td class="text-end">0.73</td>
+                                    <td class="text-end">6.9</td>
+                                    <td class="text-end">601</td>
+                                    <td class="text-end">100.7</td>
+                                </tr>
+                                <tr>
+                                    <td>Kunduran</td>
+                                    <td class="text-end">68.5</td>
+                                    <td class="text-end">0.63</td>
+                                    <td class="text-end">7.49</td>
+                                    <td class="text-end">549</td>
+                                    <td class="text-end">100.5</td>
+                                </tr>
+                                <tr>
+                                    <td>Todanan</td>
+                                    <td class="text-end">66.3</td>
+                                    <td class="text-end">0.91</td>
+                                    <td class="text-end">7.25</td>
+                                    <td class="text-end">426</td>
+                                    <td class="text-end">102.4</td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                                <tr class="table-light fw-bold">
+                                    <td>Kabupaten Blora</td>
+                                    <td class="text-end">914.2</td>
+                                    <td class="text-end">0.61</td>
+                                    <td class="text-end">100</td>
+                                    <td class="text-end">467</td>
+                                    <td class="text-end">100</td>
+                                </tr>
+                            </tfoot>
                         </table>
                     </div>
                 </div>
-                <div class="tab-pane fade" id="pane-fasilitas" role="tabpanel" data-file="fasilitas_kesehatan_kecamatan.csv">
+                <div class="tab-pane fade" id="pane-fasilitas" role="tabpanel"
+                    data-file="fasilitas_kesehatan_kecamatan.csv">
                     <div class="table-responsive">
                         <table class="table table-striped table-hover align-middle">
-                            <thead class="table-primary"><tr><th>Kecamatan</th><th class="text-end">Rumah Sakit Umum</th><th class="text-end">Rumah Sakit Khusus</th><th class="text-end">Puskesmas Rawat Inap</th><th class="text-end">Puskesmas Non Rawat Inap</th><th class="text-end">Klinik Pratama</th><th class="text-end">Posyandu</th></tr></thead>
-                            <tbody><tr><td>Jati</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">93</td></tr><tr><td>Randublatung</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">1</td><td class="text-end">2</td><td class="text-end">117</td></tr><tr><td>Kradenan</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">58</td></tr><tr><td>Kedungtuban</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">81</td></tr><tr><td>Cepu</td><td class="text-end">3</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">2</td><td class="text-end">10</td><td class="text-end">95</td></tr><tr><td>Sambong</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">43</td></tr><tr><td>Jiken</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">55</td></tr><tr><td>Bogorejo</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">49</td></tr><tr><td>Jepon</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">1</td><td class="text-end">3</td><td class="text-end">94</td></tr><tr><td>Kota Blora</td><td class="text-end">4</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">1</td><td class="text-end">16</td><td class="text-end">133</td></tr><tr><td>Banjarejo</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">77</td></tr><tr><td>Tunjungan</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">2</td><td class="text-end">71</td></tr><tr><td>Japah</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">58</td></tr><tr><td>Ngawen</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">1</td><td class="text-end">1</td><td class="text-end">85</td></tr><tr><td>Kunduran</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">1</td><td class="text-end">1</td><td class="text-end">107</td></tr><tr><td>Todanan</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">1</td><td class="text-end">1</td><td class="text-end">97</td></tr></tbody>
-                            <tfoot><tr class="table-light fw-bold"><td>Kabupaten Blora</td><td class="text-end">10</td><td class="text-end">0</td><td class="text-end">16</td><td class="text-end">10</td><td class="text-end">39</td><td class="text-end">1313</td></tr></tfoot>
+                            <thead class="table-primary">
+                                <tr>
+                                    <th>Kecamatan</th>
+                                    <th class="text-end">Rumah Sakit Umum</th>
+                                    <th class="text-end">Rumah Sakit Khusus</th>
+                                    <th class="text-end">Puskesmas Rawat Inap</th>
+                                    <th class="text-end">Puskesmas Non Rawat Inap</th>
+                                    <th class="text-end">Klinik Pratama</th>
+                                    <th class="text-end">Posyandu</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Jati</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">93</td>
+                                </tr>
+                                <tr>
+                                    <td>Randublatung</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">117</td>
+                                </tr>
+                                <tr>
+                                    <td>Kradenan</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">58</td>
+                                </tr>
+                                <tr>
+                                    <td>Kedungtuban</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">81</td>
+                                </tr>
+                                <tr>
+                                    <td>Cepu</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">10</td>
+                                    <td class="text-end">95</td>
+                                </tr>
+                                <tr>
+                                    <td>Sambong</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">43</td>
+                                </tr>
+                                <tr>
+                                    <td>Jiken</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">55</td>
+                                </tr>
+                                <tr>
+                                    <td>Bogorejo</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">49</td>
+                                </tr>
+                                <tr>
+                                    <td>Jepon</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">94</td>
+                                </tr>
+                                <tr>
+                                    <td>Kota Blora</td>
+                                    <td class="text-end">4</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">16</td>
+                                    <td class="text-end">133</td>
+                                </tr>
+                                <tr>
+                                    <td>Banjarejo</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">77</td>
+                                </tr>
+                                <tr>
+                                    <td>Tunjungan</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">71</td>
+                                </tr>
+                                <tr>
+                                    <td>Japah</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">58</td>
+                                </tr>
+                                <tr>
+                                    <td>Ngawen</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">85</td>
+                                </tr>
+                                <tr>
+                                    <td>Kunduran</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">107</td>
+                                </tr>
+                                <tr>
+                                    <td>Todanan</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">97</td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                                <tr class="table-light fw-bold">
+                                    <td>Kabupaten Blora</td>
+                                    <td class="text-end">10</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">16</td>
+                                    <td class="text-end">10</td>
+                                    <td class="text-end">39</td>
+                                    <td class="text-end">1313</td>
+                                </tr>
+                            </tfoot>
                         </table>
                     </div>
                 </div>
                 <div class="tab-pane fade" id="pane-sarana" role="tabpanel" data-file="sarana_kesehatan_kecamatan.csv">
                     <div class="table-responsive">
                         <table class="table table-striped table-hover align-middle">
-                            <thead class="table-primary"><tr><th>Kecamatan</th><th class="text-end">Rumah Sakit</th><th class="text-end">Puskesmas</th><th class="text-end">Puskesmas Pembantu</th><th class="text-end">Apotek</th><th class="text-end">Klinik Utama (Unit)</th><th class="text-end">Balai Kesehatan</th><th class="text-end">Klinik Pratama</th></tr></thead>
-                            <tbody><tr><td>Jati</td><td class="text-end">0</td><td class="text-end">2</td><td class="text-end">2</td><td class="text-end">3</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">0</td></tr><tr><td>Randublatung</td><td class="text-end">1</td><td class="text-end">2</td><td class="text-end">1</td><td class="text-end">5</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td></tr><tr><td>Kradenan</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">3</td><td class="text-end">2</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">0</td></tr><tr><td>Kedungtuban</td><td class="text-end">0</td><td class="text-end">2</td><td class="text-end">2</td><td class="text-end">7</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">0</td></tr><tr><td>Cepu</td><td class="text-end">2</td><td class="text-end">3</td><td class="text-end">2</td><td class="text-end">8</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">3</td></tr><tr><td>Sambong</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">2</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td></tr><tr><td>Jiken</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">3</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">0</td></tr><tr><td>Bogorejo</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">3</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td></tr><tr><td>Jepon</td><td class="text-end">1</td><td class="text-end">2</td><td class="text-end">3</td><td class="text-end">4</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td></tr><tr><td>Kota Blora</td><td class="text-end">3</td><td class="text-end">2</td><td class="text-end">5</td><td class="text-end">12</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">8</td></tr><tr><td>Banjarejo</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">3</td><td class="text-end">2</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">0</td></tr><tr><td>Tunjungan</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">3</td><td class="text-end">3</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">1</td></tr><tr><td>Japah</td><td class="text-end">0</td><td class="text-end">1</td><td class="text-end">4</td><td class="text-end">1</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">0</td></tr><tr><td>Ngawen</td><td class="text-end">0</td><td class="text-end">3</td><td class="text-end">4</td><td class="text-end">4</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td></tr><tr><td>Kunduran</td><td class="text-end">1</td><td class="text-end">2</td><td class="text-end">3</td><td class="text-end">4</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td></tr><tr><td>Todanan</td><td class="text-end">0</td><td class="text-end">2</td><td class="text-end">5</td><td class="text-end">3</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">1</td></tr></tbody>
-                            <tfoot><tr class="table-light fw-bold"><td>Kabupaten Blora</td><td class="text-end">8</td><td class="text-end">27</td><td class="text-end">48</td><td class="text-end">61</td><td class="text-end">2</td><td class="text-end">0</td><td class="text-end">19</td></tr></tfoot>
+                            <thead class="table-primary">
+                                <tr>
+                                    <th>Kecamatan</th>
+                                    <th class="text-end">Rumah Sakit</th>
+                                    <th class="text-end">Puskesmas</th>
+                                    <th class="text-end">Puskesmas Pembantu</th>
+                                    <th class="text-end">Apotek</th>
+                                    <th class="text-end">Klinik Utama (Unit)</th>
+                                    <th class="text-end">Balai Kesehatan</th>
+                                    <th class="text-end">Klinik Pratama</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Jati</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                </tr>
+                                <tr>
+                                    <td>Randublatung</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">5</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                </tr>
+                                <tr>
+                                    <td>Kradenan</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                </tr>
+                                <tr>
+                                    <td>Kedungtuban</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">7</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                </tr>
+                                <tr>
+                                    <td>Cepu</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">8</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">3</td>
+                                </tr>
+                                <tr>
+                                    <td>Sambong</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                </tr>
+                                <tr>
+                                    <td>Jiken</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                </tr>
+                                <tr>
+                                    <td>Bogorejo</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                </tr>
+                                <tr>
+                                    <td>Jepon</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">4</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                </tr>
+                                <tr>
+                                    <td>Kota Blora</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">5</td>
+                                    <td class="text-end">12</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">8</td>
+                                </tr>
+                                <tr>
+                                    <td>Banjarejo</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                </tr>
+                                <tr>
+                                    <td>Tunjungan</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                </tr>
+                                <tr>
+                                    <td>Japah</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">4</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                </tr>
+                                <tr>
+                                    <td>Ngawen</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">4</td>
+                                    <td class="text-end">4</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                </tr>
+                                <tr>
+                                    <td>Kunduran</td>
+                                    <td class="text-end">1</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">4</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                </tr>
+                                <tr>
+                                    <td>Todanan</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">5</td>
+                                    <td class="text-end">3</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">1</td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                                <tr class="table-light fw-bold">
+                                    <td>Kabupaten Blora</td>
+                                    <td class="text-end">8</td>
+                                    <td class="text-end">27</td>
+                                    <td class="text-end">48</td>
+                                    <td class="text-end">61</td>
+                                    <td class="text-end">2</td>
+                                    <td class="text-end">0</td>
+                                    <td class="text-end">19</td>
+                                </tr>
+                            </tfoot>
                         </table>
                     </div>
                 </div>
             </div>
-            <p class="text-secondary small mt-3 mb-0">Sumber: BPS Kabupaten Blora, 2025 (<a href="sumber_data.html">lihat Sumber Data</a>). Baris total pada tabel Fasilitas dan Sarana dihitung dari jumlah seluruh kecamatan.</p>
+            <p class="text-secondary small mt-3 mb-0">Sumber: BPS Kabupaten Blora, 2025 (<a
+                    href="sumber_data.html">lihat Sumber Data</a>). Baris total pada tabel Fasilitas dan Sarana dihitung
+                dari jumlah seluruh kecamatan.</p>
         </div>
     </div>
 
-<!-- Footer Start -->
-<footer class="kaki"><div class="container">
-<div class="kaki-isi">
-<div><h4><i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health</h4><p>Peta interaktif persebaran fasilitas kesehatan di Kabupaten Blora, Jawa Tengah.</p></div>
-<div><h5>Jelajahi</h5><ul class="dua"><li><a href="index.html">Beranda</a></li><li><a href="peta_persebaran.html">Peta Sebaran</a></li><li><a href="data_kecamatan.html">Data Kecamatan</a></li><li><a href="statistik.html">Statistik</a></li><li><a href="sumber_data.html">Sumber Data</a></li><li><a href="metodologi.html">Metodologi</a></li><li><a href="kontak.html">Kontak</a></li></ul></div>
-<div><h5>Kontak</h5><ul><li><i class="fas fa-map-marker-alt me-2"></i>Kabupaten Blora, Jawa Tengah</li><li><i class="fas fa-envelope me-2"></i><a href="mailto:luriyantinovikaps@gmail.com">luriyantinovikaps@gmail.com</a></li></ul></div>
-</div>
-<p class="kaki-cipta">© WebGIS Blora Health. Hak cipta dilindungi.</p>
-</div></footer>
-<a href="#" class="back-to-top ke-atas" aria-label="Kembali ke atas">↑</a>
-<script src="js/umum.js"></script>
+    <!-- Footer Start -->
+    <footer class="kaki">
+        <div class="container">
+            <div class="kaki-isi">
+                <div>
+                    <h4><i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health</h4>
+                    <p>Peta interaktif persebaran fasilitas kesehatan di Kabupaten Blora, Jawa Tengah.</p>
+                </div>
+                <div>
+                    <h5>Jelajahi</h5>
+                    <ul class="dua">
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="peta_persebaran.html">Peta Sebaran</a></li>
+                        <li><a href="data_kecamatan.html">Data Kecamatan</a></li>
+                        <li><a href="statistik.html">Statistik</a></li>
+                        <li><a href="sumber_data.html">Sumber Data</a></li>
+                        <li><a href="metodologi.html">Metodologi</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5>Kontak</h5>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt me-2"></i>Kabupaten Blora, Jawa Tengah</li>
+                        <li><i class="fas fa-envelope me-2"></i><a
+                                href="mailto:luriyantinovikaps@gmail.com">luriyantinovikaps@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="kaki-cipta">© WebGIS Blora Health. Hak cipta dilindungi.</p>
+        </div>
+    </footer>
+    <a href="#" class="back-to-top ke-atas" aria-label="Kembali ke atas">↑</a>
+    <script src="js/umum.js"></script>
 
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>

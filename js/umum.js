@@ -1,4 +1,3 @@
-// Dipakai semua halaman: tombol ke atas dan animasi muncul
 (() => {
     const tombol = document.querySelector('.ke-atas');
     const atur = () => tombol.style.display = scrollY > 300 ? 'grid' : 'none';

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="utf-8">
     <title>Peta Sebaran | WebGIS Blora Health</title>
@@ -8,80 +9,132 @@
     <meta content="Jelajahi lokasi fasilitas kesehatan di Kabupaten Blora pada peta interaktif." name="description">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
     <link href="lib/animate/animate.min.css" rel="stylesheet">
     <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
     <link href="css/modern.css" rel="stylesheet">
-    <!-- Aktifkan setelah materi dosen -->
     <!-- <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/> -->
     <link href="css/halaman.css" rel="stylesheet">
 </head>
+
 <body class="inner">
-    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status"><span class="sr-only">Memuat...</span></div>
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status"><span
+                class="sr-only">Memuat...</span></div>
     </div>
 
     <div class="container-fluid position-relative p-0">
-    <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
-        <a href="index.html" class="navbar-brand p-0"><span class="h3 text-primary m-0"><i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health</span></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Buka menu navigasi"><span class="fa fa-bars"></span></button>
-        <div class="collapse navbar-collapse" id="navbarCollapse">
-            <div class="navbar-nav ms-auto py-0">
-                <a href="index.html" class="nav-item nav-link">Beranda</a>
-                <a href="peta_persebaran.html" class="nav-item nav-link active" aria-current="page">Peta Sebaran</a>
-                <div class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Data</a><div class="dropdown-menu m-0"><a href="data_kecamatan.html" class="dropdown-item">Data Kecamatan</a><a href="statistik.html" class="dropdown-item">Statistik</a></div></div>
-                <div class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Informasi</a><div class="dropdown-menu m-0"><a href="sumber_data.html" class="dropdown-item">Sumber Data</a><a href="metodologi.html" class="dropdown-item">Metodologi</a></div></div>
-                <a href="kontak.html" class="nav-item nav-link">Kontak</a>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
+            <a href="index.html" class="navbar-brand p-0"><span class="h3 text-primary m-0"><i
+                        class="fas fa-heartbeat me-2"></i>WebGIS Blora Health</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+                aria-controls="navbarCollapse" aria-expanded="false" aria-label="Buka menu navigasi"><span
+                    class="fa fa-bars"></span></button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto py-0">
+                    <a href="index.html" class="nav-item nav-link">Beranda</a>
+                    <a href="peta_persebaran.html" class="nav-item nav-link active" aria-current="page">Peta Sebaran</a>
+                    <div class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle"
+                            data-bs-toggle="dropdown">Data</a>
+                        <div class="dropdown-menu m-0"><a href="data_kecamatan.html" class="dropdown-item">Data
+                                Kecamatan</a><a href="statistik.html" class="dropdown-item">Statistik</a></div>
+                    </div>
+                    <div class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle"
+                            data-bs-toggle="dropdown">Informasi</a>
+                        <div class="dropdown-menu m-0"><a href="sumber_data.html" class="dropdown-item">Sumber
+                                Data</a><a href="metodologi.html" class="dropdown-item">Metodologi</a></div>
+                    </div>
+                    <a href="kontak.html" class="nav-item nav-link">Kontak</a>
+                </div>
+                <a href="data/peta_blora_health.zip" download
+                    class="btn btn-primary rounded-pill text-white py-2 px-4 ms-lg-3 mt-3 mt-lg-0"><i
+                        class="fas fa-download me-2"></i>Unduh Peta</a>
             </div>
-            <a href="data/peta_blora_health.zip" download class="btn btn-primary rounded-pill text-white py-2 px-4 ms-lg-3 mt-3 mt-lg-0"><i class="fas fa-download me-2"></i>Unduh Data</a>
-        </div>
-    </nav>
-</div>
+        </nav>
+    </div>
 
-    <header class="page-banner"><div class="container">
-<ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Beranda</a></li><li class="breadcrumb-item active">Peta Sebaran</li></ol>
-<h1>Peta sebaran fasilitas kesehatan</h1><p>Tiga peta tematik: fasilitas kesehatan, sarana kesehatan, dan kepadatan penduduk di 16 kecamatan.</p></div></header>
+    <header class="page-banner">
+        <div class="container">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Beranda</a></li>
+                <li class="breadcrumb-item active">Peta Sebaran</li>
+            </ol>
+            <h1>Peta sebaran fasilitas kesehatan</h1>
+            <p>Tiga peta tematik: fasilitas kesehatan, sarana kesehatan, dan kepadatan penduduk di 16 kecamatan.</p>
+        </div>
+    </header>
     <div class="container-fluid py-5">
         <div class="container px-lg-4">
             <div class="map-workspace">
                 <div class="map-tabs" role="tablist" aria-label="Pilih peta tematik">
-                    <button class="map-tab active" type="button" data-map="peta/peta jumlah fasilitas/index.html" aria-selected="true">Jumlah Fasilitas Kesehatan</button>
-                    <button class="map-tab" type="button" data-map="peta/peta sarana kesehatan/index.html" aria-selected="false">Sarana Kesehatan</button>
-                    <button class="map-tab" type="button" data-map="peta/peta jumlah penduduk/index.html" aria-selected="false">Kepadatan Penduduk</button>
+                    <button class="map-tab active" type="button" data-map="peta/peta jumlah fasilitas/index.html"
+                        aria-selected="true">Jumlah Fasilitas Kesehatan</button>
+                    <button class="map-tab" type="button" data-map="peta/peta sarana kesehatan/index.html"
+                        aria-selected="false">Sarana Kesehatan</button>
+                    <button class="map-tab" type="button" data-map="peta/peta jumlah penduduk/index.html"
+                        aria-selected="false">Kepadatan Penduduk</button>
                 </div>
-                <iframe id="qgis-map" class="map-frame" src="peta/peta jumlah fasilitas/index.html" title="Peta interaktif tematik Kabupaten Blora" loading="lazy" allowfullscreen></iframe>
-                <p class="map-note mt-3 mb-0"><i class="fas fa-info-circle me-2" style="color:var(--green)"></i>Gunakan kontrol pada peta untuk memperbesar, memperkecil, dan melihat informasi wilayah.</p>
+                <iframe id="qgis-map" class="map-frame" src="peta/peta jumlah fasilitas/index.html"
+                    title="Peta interaktif tematik Kabupaten Blora" loading="lazy" allowfullscreen></iframe>
+                <p class="map-note mt-3 mb-0"><i class="fas fa-info-circle me-2" style="color:var(--green)"></i>Gunakan
+                    kontrol pada peta untuk memperbesar, memperkecil, dan melihat informasi wilayah.</p>
             </div>
         </div>
     </div>
     <script>
-    document.addEventListener('DOMContentLoaded', function(){
-      const frame=document.getElementById('qgis-map');
-      document.querySelectorAll('.map-tab').forEach(function(tab){
-        tab.addEventListener('click',function(){
-          frame.src=tab.dataset.map;
-          document.querySelectorAll('.map-tab').forEach(function(item){item.classList.remove('active');item.setAttribute('aria-selected','false')});
-          tab.classList.add('active');tab.setAttribute('aria-selected','true');
+        document.addEventListener('DOMContentLoaded', function () {
+            const frame = document.getElementById('qgis-map');
+            document.querySelectorAll('.map-tab').forEach(function (tab) {
+                tab.addEventListener('click', function () {
+                    frame.src = tab.dataset.map;
+                    document.querySelectorAll('.map-tab').forEach(function (item) { item.classList.remove('active'); item.setAttribute('aria-selected', 'false') });
+                    tab.classList.add('active'); tab.setAttribute('aria-selected', 'true');
+                });
+            });
         });
-      });
-    });
     </script>
 
-<!-- Footer Start -->
-<footer class="kaki"><div class="container">
-<div class="kaki-isi">
-<div><h4><i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health</h4><p>Peta interaktif persebaran fasilitas kesehatan di Kabupaten Blora, Jawa Tengah.</p></div>
-<div><h5>Jelajahi</h5><ul class="dua"><li><a href="index.html">Beranda</a></li><li><a href="peta_persebaran.html">Peta Sebaran</a></li><li><a href="data_kecamatan.html">Data Kecamatan</a></li><li><a href="statistik.html">Statistik</a></li><li><a href="sumber_data.html">Sumber Data</a></li><li><a href="metodologi.html">Metodologi</a></li><li><a href="kontak.html">Kontak</a></li></ul></div>
-<div><h5>Kontak</h5><ul><li><i class="fas fa-map-marker-alt me-2"></i>Kabupaten Blora, Jawa Tengah</li><li><i class="fas fa-envelope me-2"></i><a href="mailto:luriyantinovikaps@gmail.com">luriyantinovikaps@gmail.com</a></li></ul></div>
-</div>
-<p class="kaki-cipta">© WebGIS Blora Health. Hak cipta dilindungi.</p>
-</div></footer>
-<a href="#" class="back-to-top ke-atas" aria-label="Kembali ke atas">↑</a>
-<script src="js/umum.js"></script>
+    <!-- Footer Start -->
+    <footer class="kaki">
+        <div class="container">
+            <div class="kaki-isi">
+                <div>
+                    <h4><i class="fas fa-heartbeat me-2"></i>WebGIS Blora Health</h4>
+                    <p>Peta interaktif persebaran fasilitas kesehatan di Kabupaten Blora, Jawa Tengah.</p>
+                </div>
+                <div>
+                    <h5>Jelajahi</h5>
+                    <ul class="dua">
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="peta_persebaran.html">Peta Sebaran</a></li>
+                        <li><a href="data_kecamatan.html">Data Kecamatan</a></li>
+                        <li><a href="statistik.html">Statistik</a></li>
+                        <li><a href="sumber_data.html">Sumber Data</a></li>
+                        <li><a href="metodologi.html">Metodologi</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5>Kontak</h5>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt me-2"></i>Kabupaten Blora, Jawa Tengah</li>
+                        <li><i class="fas fa-envelope me-2"></i><a
+                                href="mailto:luriyantinovikaps@gmail.com">luriyantinovikaps@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="kaki-cipta">© WebGIS Blora Health. Hak cipta dilindungi.</p>
+        </div>
+    </footer>
+    <a href="#" class="back-to-top ke-atas" aria-label="Kembali ke atas">↑</a>
+    <script src="js/umum.js"></script>
 
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
@@ -95,3 +148,4 @@
     <!-- <script src="js/peta.js"></script> -->
 </body>
 </html>
+

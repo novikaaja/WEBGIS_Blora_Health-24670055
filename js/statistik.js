@@ -1,4 +1,3 @@
-// Semua grafik mengambil angka dari js/data-statistik.js
 const HIJAU = ['#123f34', '#18765d', '#5aa583', '#b5d8c5'];
 Chart.defaults.font.family = "'DM Sans', sans-serif";
 Chart.defaults.color = '#53675d';
@@ -70,7 +69,6 @@ grafik('g-sarana', {
     options: mendatar()
 });
 
-// Angka ringkasan menghitung naik
 document.querySelectorAll('.angka strong').forEach(el => {
     const akhir = Number(el.textContent.replace(/\./g, ''));
     let awal;
